@@ -1,6 +1,4 @@
 
-<!-- ================= PROJECTS ================= -->
-
 ## Featured Projects
 
 ### 01. Billing Manager
@@ -17,6 +15,12 @@
 
 - Interactive To-Do application.
 - Helps users organize daily tasks.
-- Clean and responsive user interface.
+- Clean and responsive interface.
 
----
+### 03. Library Management System
+
+**Java**
+
+- Manage book records efficiently.
+- Add, display, issue and return books.
+- Implemented using Java and ArrayList.
