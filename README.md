@@ -1,18 +1,8 @@
-
-<!-- ================= TOP BANNER ================= -->
-
-<div align="center">
-
-<img width="100%" height="220"
-src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:123B5D,100:06B6D4&height=220&section=header&text=Abhay%20Kesharwani&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" />
-
-</div>
-
-<!-- ================= NAME SECTION ================= -->
+# 👋 Abhay Kesharwani
 
 <div align="center">
 
-# Abhay Kesharwani
+<img width="100%" height="220" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:123B5D,100:06B6D4&height=220&section=header&text=Abhay%20Kesharwani&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" />
 
 ### Java Backend Developer | BCA Student
 
@@ -29,26 +19,22 @@ Building applications with Java, Spring Boot and modern technologies.
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
-
-## About Me
+## 🚀 About Me
 
 I'm a BCA student passionate about software development and backend engineering.
 
-- Currently focusing on **Java and Spring Boot**.
-- Learning backend development and database management.
-- Practicing Data Structures and Algorithms.
-- Solved **100+ problems on LeetCode**.
-- Interested in building real-world applications.
-- Always exploring new technologies.
+- 🔭 Currently focusing on **Java and Spring Boot**.
+- 🌱 Learning backend development and database management.
+- 💻 Practicing Data Structures and Algorithms.
+- 🧩 Solved **100+ problems on LeetCode**.
+- 🎯 Interested in building real-world applications.
+- 📚 Always exploring new technologies.
 
 **Career Goal:** To become a skilled Java Backend Developer.
 
 ---
 
-<!-- ================= TECH STACK ================= -->
-
-## Technical Skills
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
@@ -76,9 +62,7 @@ I'm a BCA student passionate about software development and backend engineering.
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-
-## Featured Projects
+## 💼 Featured Projects
 
 ### 01. Billing Manager
 
@@ -106,60 +90,55 @@ I'm a BCA student passionate about software development and backend engineering.
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165"
-src="https://github-readme-stats.vercel.app/api?username=abhaykeshari&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=abhaykeshari&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img height="165"
-src="https://github-readme-streak-stats.herokuapp.com/?user=abhaykeshari&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=abhaykeshari&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img width="55%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhaykeshari&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhaykeshari&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-<!-- ================= LEETCODE ================= -->
-
-## LeetCode Profile
+## 🧩 LeetCode Profile
 
 <div align="center">
 
-<a href="[https://leetcode.com/u/abhaykeshari/](https://leetcode.com/u/abhi_kezzz/)">
+<a href="https://leetcode.com/u/abhi_kezzz/" target="_blank">
 
-<img src="https://leetcard.jacoblin.cool/abhaykeshari?theme=dark&font=Baloo&ext=heatmap" width="500" />
+<img src="https://leetcard.jacoblin.cool/abhi_kezzz?theme=dark&font=Baloo&ext=heatmap" width="500" alt="Abhay's LeetCode Stats" />
 
 </a>
 
+<br/>
+
 **100+ Problems Solved**
+
+<a href="https://leetcode.com/u/abhi_kezzz/">
+<img src="https://img.shields.io/badge/Visit%20LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
 </div>
 
 ---
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-## Contribution Activity
+## 🐍 Contribution Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abhaykeshari/abhaykeshari/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
+<img src="https://raw.githubusercontent.com/abhaykeshari/abhaykeshari/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 
 </div>
 
 ---
 
-<!-- ================= CONNECT ================= -->
-
-## Connect With Me
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -171,7 +150,7 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhaykeshari
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://leetcode.com/u/abhaykeshari/">
+<a href="https://leetcode.com/u/abhi_kezzz/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 
